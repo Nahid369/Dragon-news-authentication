@@ -3,6 +3,8 @@ import { createBrowserRouter, Navigate } from 'react-router-dom';
 import Homelayout from '../layouts/Homelayout/Homelayout';
 import Newscategory from '../Pages/Newscategory/Newscategory';
 import AuthLayout from '../layouts/AuthLayout/AuthLayout';
+import Login from '../Pages/Login/Login';
+import Register from '../Pages/Register/Register';
 
 
 const routes = createBrowserRouter([
@@ -29,11 +31,11 @@ const routes = createBrowserRouter([
       children: [
         {
             path:'/auth/login',
-            element: <h2>login</h2>
+            element: <Login></Login>
         },
         {
             path:'/auth/register',
-            element: <h2>Register</h2>
+            element: <Register></Register>
         }
       ]
      },
